@@ -79,7 +79,7 @@
 </li>
 </ol>
 <hr>
-<h2>JS 환경</h2>
+<h2>📝JS 환경</h2>
 <ul>
 <li><strong>Runtime</strong>
 <ul>
