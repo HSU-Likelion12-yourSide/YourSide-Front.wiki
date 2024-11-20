@@ -281,7 +281,7 @@ last();
 </ol>
 <p><strong>MicroStack Queue → Animation Frames → MacroStack Queue</strong></p>
 <hr>
-<h2>비동기와 멀티 스레드의 차이</h2>
+<h2>📝비동기와 멀티 스레드의 차이</h2>
 <ul>
 <li>
 <p>동기와 비동기는 작업의 순서를 정하는 시스템이다. 즉, 작업 처리를 직렬로 처리하는지 병렬로 처리하는지의 차이인 것이다.</p>
@@ -292,7 +292,7 @@ last();
 <li>
 <p>따라서 동기와 스레드의 개념과 크기는 애초부터 다른 것이며 혼동되서는 안된다.</p>
 </li>
-<li>
+
 <h2>📝비동기와 같은 작업들은 어떻게 처리했는가</h2>
 <p>비동기와 같은 작업들은 useEffect를 적극 활용하고 비동기와 관련된 코드들은 모두 trigger와 같은 버튼들로 처리하려 노력했다. 그 예로 가장 대표적인 것은 useFetchAPI와 Button.Component에서 prop로 event함수 또는 일반 함수들을 넘겨 받아 동작하게 했다.</p>
 <ul>
@@ -310,7 +310,7 @@ last();
   </li>
 </ul>
 
-</li>
+
 <li>
 <p>하지만 useFetchAPI를 보면 Promise로 구성 되어 있지만 만약 useFetchAPI가 동기에 2개가 동작해야한다면 이또한 작업의 우선순위를 정하는 것이 중요해진다.</p>
 </li>
