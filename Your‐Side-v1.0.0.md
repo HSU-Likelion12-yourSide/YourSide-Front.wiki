@@ -11,7 +11,7 @@
 - lib
 - custom Hook
 ---
-# 우리는 CSR인가 SSR 인가?
+# ⚙ 우리는 CSR인가 SSR 인가?
 -
 
 # ⚙ 비동기와 같은 작업들은 어떻게 처리했는가?
@@ -226,7 +226,7 @@ last();
 </li>
 </ul>
 <hr>
-<h3><strong>Enevt-Loop</strong></h3>
+<h2>📝<strong>Enevt-Loop</strong></h2>
 <ul>
 <li>
 <p>그렇다면 우리는 여기서 전반적인 Event는 어떻게 관리가 되는 것이며 무엇으로 부터 동작을 하는 것인지에 대한 의문을 가질 수 있다.</p>
@@ -292,7 +292,7 @@ last();
 <li>
 <p>따라서 동기와 스레드의 개념과 크기는 애초부터 다른 것이며 혼동되서는 안된다.</p>
 </li>
-
+<hr>
 <h2>📝비동기와 같은 작업들은 어떻게 처리했는가</h2>
 <p>비동기와 같은 작업들은 useEffect를 적극 활용하고 비동기와 관련된 코드들은 모두 trigger와 같은 버튼들로 처리하려 노력했다. 그 예로 가장 대표적인 것은 useFetchAPI와 Button.Component에서 prop로 event함수 또는 일반 함수들을 넘겨 받아 동작하게 했다.</p>
 <ul>
@@ -319,32 +319,32 @@ last();
 </body>
 </html>
 
-# ContextAPI로 전역 상태 변수를 관리하자
+# ⚙ ContextAPI로 전역 상태 변수를 관리하자
 -
 
-# Axios instance로 우리들만의 Custom Hook을 만들자
+# ⚙ Axios instance로 우리들만의 Custom Hook을 만들자
 -
 
-# Js와 Jsx를 구별한 이유는 무엇인가?
+# ⚙ Js와 Jsx를 구별한 이유는 무엇인가?
 -
 
-# Modal의 숨겨진 동작 원리
+# ⚙ Modal의 숨겨진 동작 원리
 -
 
-# 프로젝트를 위한 디렉토리 구조 그리고 앞으로의 구조
+# ⚙ 프로젝트를 위한 디렉토리 구조 그리고 앞으로의 구조
 -
 
-# 사용자의 ID를 어떻게 관리하는가?
+# ⚙ 사용자의 ID를 어떻게 관리하는가?
 -
 
-# 트러블슈팅
+# ⚙ 트러블슈팅
 -
 
-# 아쉬웠던 순간들
+# ⚙ 아쉬웠던 순간들
 -
 
-# 앞으로의 Your-Side는?
+# ⚙ 앞으로의 Your-Side는?
 -
 
-# Reference List
+# ⚙ Reference List
 - 🔗[Reference-Link]()
