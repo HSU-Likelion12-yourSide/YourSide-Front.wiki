@@ -1,5 +1,5 @@
 # Your-Side v1.0.0
-- [📝 Infor](Your-Side-v1.0.0)
+- [📝 Infor](https://github.com/HSU-Likelion12-yourSide/YourSide-Front/wiki/Your%E2%80%90Side-v1.0.0 "Your-Side-v1.0.0")
 - [⚙️ Axios instance로 우리들만의 Custom API 관리하기](./Axios-instance로-우리들만의-Custom-API-관리하기.md)
 - [⚙️ ContextAPI로 전역 상태 변수를 관리하기](./ContextAPI로-전역-상태-변수를-관리하기.md)
 - [⚙️ Js와 Jsx를 구별한 이유는 무엇인가?](./Js와-Jsx를-구별한-이유는-무엇인가.md)
