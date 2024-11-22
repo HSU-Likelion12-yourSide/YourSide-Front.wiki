@@ -83,7 +83,7 @@
 # Web Link
 Web-Site
 <div id="web-site">
-  <a href="https://www.notion.so/4bfc/77a113431d0c43afbd318f291c38a6e0" title="Your-Side-Notion">
+  <a href="https://your-side.vercel.app/" title="Your-Side-Notion">
     <img src="https://img.shields.io/badge/YourSide-204598?style=for-the-badge&logo=google-chrome&logoColor=white" alt="YourSide">
   </a>
 </div>
