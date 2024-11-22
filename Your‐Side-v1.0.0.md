@@ -1,5 +1,5 @@
 # Your-Side
-<img src="[./src/Global/image/logo.png](https://github.com/user-attachments/assets/d6ff7ab2-e853-432b-a1b7-f3a59f5d14f4)" alt="alt text" width="300px">
+<img src="https://github.com/user-attachments/assets/d6ff7ab2-e853-432b-a1b7-f3a59f5d14f4" alt="alt text" width="300px">
 
 # List
 <details close>
