@@ -7,9 +7,9 @@
 - [⚙️ Modal의 숨겨진 동작 원리](./Modal의-숨겨진-동작-원리.md)
 - [⚙️ 사용자의 ID를 어떻게 관리하는가?](./사용자의-ID를-어떻게-관리하는가.md)
 - [⚙️ 아쉬웠던 순간들](./아쉬웠던-순간들.md)
-- [⚙️ 트러블슈팅](./트러블슈팅.md)
 - [⚙️ 프로젝트를 위한 디렉토리 구조](https://github.com/HSU-Likelion12-yourSide/YourSide-Front/wiki/%E2%9A%99-%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8%EB%A5%BC-%EC%9C%84%ED%95%9C-%EB%94%94%EB%A0%89%ED%86%A0%EB%A6%AC-%EA%B5%AC%EC%A1%B0)
 - [⚙️ Js와 Jsx를 구별한 이유는 무엇인가?](./Js와-Jsx를-구별한-이유는-무엇인가.md)
+- [⚙️ 트러블슈팅](https://github.com/HSU-Likelion12-yourSide/YourSide-Front/wiki/%E2%9A%99-%ED%8A%B8%EB%9F%AC%EB%B8%94%EC%8A%88%ED%8C%85)
 - [⚙️ 앞으로의 Your-Side는?](https://github.com/HSU-Likelion12-yourSide/YourSide-Front/wiki/%E2%9A%99-%EC%95%9E%EC%9C%BC%EB%A1%9C%EC%9D%98-Your-Side%EB%8A%94)
 
 # Your-Side v2.0.0
