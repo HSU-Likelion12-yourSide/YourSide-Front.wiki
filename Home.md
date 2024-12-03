@@ -50,58 +50,49 @@ Your-Side를 개발하면서 팀원들과 중요하게 다루었던 Topic을 위
 
 <details>
   <summary><h2>📚Your-Side Spec Ver.1.0.0</h2></summary>
-  <div>
-    <h3>Front-Skill</h3>
-    <div>
-      <img src="https://img.shields.io/badge/html5-E34F26?style=for-the-badge&logo=html5&logoColor=white">
-      <img src="https://img.shields.io/badge/React-2B2B2B?style=for-the-badge&logo=React&logoColor=#">
-      <img src="https://img.shields.io/badge/Sass-CC6699?style=for-the-badge&logo=Sass&logoColor=white">
-      <img src="https://img.shields.io/badge/javascript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=white">
-      <img src="https://img.shields.io/badge/JSDoc-212529?style=for-the-badge&logo=javascript&logoColor=#">
-      <br>
-      <img src="https://img.shields.io/badge/Json-000000?style=for-the-badge&logo=Json&logoColor=white">
-      <img src="https://img.shields.io/badge/.env-ECD53F?style=for-the-badge&logo=.env&logoColor=black">
-      <img src="https://img.shields.io/badge/axios-5A29E4?style=for-the-badge&logo=axios&logoColor=white">
-      <img src="https://img.shields.io/badge/react router-CA4245?style=for-the-badge&logo=react router&logoColor=white">
-    </div>
 
-    <h3>Configuration and PackageManager</h3>
-    <div>
-      <img src="https://img.shields.io/badge/npm-CB3837?style=for-the-badge&logo=npm&logoColor=white">
-      <img src="https://img.shields.io/badge/git-F05032?style=for-the-badge&logo=git&logoColor=black">
-    </div>
+### Front-Skill
 
-  <h3>Code Quality and Formatting</h3>
+![HTML5](https://img.shields.io/badge/html5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![React](https://img.shields.io/badge/React-2B2B2B?style=for-the-badge&logo=React&logoColor=#)
+![Sass](https://img.shields.io/badge/Sass-CC6699?style=for-the-badge&logo=Sass&logoColor=white)
+![JavaScript](https://img.shields.io/badge/javascript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=white)
+![JSDoc](https://img.shields.io/badge/JSDoc-212529?style=for-the-badge&logo=javascript&logoColor=#)  
+![Json](https://img.shields.io/badge/Json-000000?style=for-the-badge&logo=Json&logoColor=white)
+![.env](https://img.shields.io/badge/.env-ECD53F?style=for-the-badge&logo=.env&logoColor=black)
+![Axios](https://img.shields.io/badge/axios-5A29E4?style=for-the-badge&logo=axios&logoColor=white)
+![React Router](https://img.shields.io/badge/react%20router-CA4245?style=for-the-badge&logo=react%20router&logoColor=white)
 
-    <div>
-      <img src="https://img.shields.io/badge/ESLint-4B32C3?style=for-the-badge&logo=ESLint&logoColor=white">
-      <img src="https://img.shields.io/badge/Airbnb-FF5A5F?style=for-the-badge&logo=Airbnb&logoColor=white">
-      <img src="https://img.shields.io/badge/prettier-1B2B2B?style=for-the-badge&logo=prettier&logoColor=F7B93E">
-    </div>
-  
-    <h3>Tool</h3>
-  
-    <div>
-      <img src="https://img.shields.io/badge/postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white">
-      <img src="https://img.shields.io/badge/sourcetree-0052CC?style=for-the-badge&logo=sourcetree&logoColor=white">
-      <img src="https://img.shields.io/badge/notion-black?style=for-the-badge&logo=notion&logoColor=white">
-      <img src="https://img.shields.io/badge/Figma-FE5196?style=for-the-badge&logo=Figma&logoColor=black">
-      <img src="https://img.shields.io/badge/discord-5865F2?style=for-the-badge&logo=discord&logoColor=white">
-    </div>
-  
-    <h3>Distribution</h3>
-  
-    <div>
-      <img src="https://img.shields.io/badge/vercel-171C36?style=for-the-badge&logo=vercel&logoColor=#">
-    </div>
-  </div>
+### Configuration and PackageManager
+
+![NPM](https://img.shields.io/badge/npm-CB3837?style=for-the-badge&logo=npm&logoColor=white)
+![Git](https://img.shields.io/badge/git-F05032?style=for-the-badge&logo=git&logoColor=black)
+
+### Code Quality and Formatting
+
+![ESLint](https://img.shields.io/badge/ESLint-4B32C3?style=for-the-badge&logo=ESLint&logoColor=white)
+![Airbnb](https://img.shields.io/badge/Airbnb-FF5A5F?style=for-the-badge&logo=Airbnb&logoColor=white)
+![Prettier](https://img.shields.io/badge/prettier-1B2B2B?style=for-the-badge&logo=prettier&logoColor=F7B93E)
+
+### Tool
+
+![Postman](https://img.shields.io/badge/postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
+![SourceTree](https://img.shields.io/badge/sourcetree-0052CC?style=for-the-badge&logo=sourcetree&logoColor=white)
+![Notion](https://img.shields.io/badge/notion-black?style=for-the-badge&logo=notion&logoColor=white)
+![Figma](https://img.shields.io/badge/Figma-FE5196?style=for-the-badge&logo=Figma&logoColor=black)
+![Discord](https://img.shields.io/badge/discord-5865F2?style=for-the-badge&logo=discord&logoColor=white)
+
+### Distribution
+
+![Vercel](https://img.shields.io/badge/vercel-171C36?style=for-the-badge&logo=vercel&logoColor=#)
 
 </details>
 
 <details>
   <summary><h2>📚Your-Side Spec Ver.2.0.0</h2></summary>
-  <div> 준비 중 입니다.</div>
+  준비 중 입니다.
 </details>
+
 
 ## 
 
