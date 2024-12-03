@@ -1,7 +1,7 @@
 Welcome to the YourSide-Front wiki!
 
 # Your-Side-Wiki
-Your-Side를 개발하면서 팀원들과 중요하게 다루었던 Topic들을 위주로 기술 블로그 처럼 작성한 Your-Side 만의 Tech-Wiki입니다. 
+Your-Side를 개발하면서 팀원들과 중요하게 다루었던 Topic을 위주로 기술 블로그 처럼 작성한 Your-Side만의 Tech-Wiki입니다. 
 
 # Contact
 <span id="contact">
