@@ -307,4 +307,6 @@
 | Backend                                                                      | Backend                                                                       | Frontend/Backend                                                              |
 | [이현승](https://github.com/gesal03)                                         | [김혜진](https://github.com/khyaejin)                                         | [임혜정](https://github.com/frombunny)                                        |
 
+<br>
+<br>
 <img src="https://github.com/user-attachments/assets/4c7874e2-e3ea-469b-b7fc-3eef4a331785" alt="alt text">
