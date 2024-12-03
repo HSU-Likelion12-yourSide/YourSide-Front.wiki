@@ -10,6 +10,6 @@
 - [⚙️ 앞으로의 Your-Side는?](./앞으로의-Your-Side는.md)
 - [⚙️ 우리는 CSR인가 SSR인가?](./우리는-CSR인가-SSR인가.md)
 - [⚙️ 트러블슈팅](./트러블슈팅.md)
-- [⚙️ 프로젝트를 위한 디렉토리 구조 그림](./프로젝트를-위한-디렉토리-구조-그림.md)
+- [⚙️ 프로젝트를 위한 디렉토리 구조](https://github.com/HSU-Likelion12-yourSide/YourSide-Front/wiki/%E2%9A%99-%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8%EB%A5%BC-%EC%9C%84%ED%95%9C-%EB%94%94%EB%A0%89%ED%86%A0%EB%A6%AC-%EA%B5%AC%EC%A1%B0)
 
 # Your-Side v2.0.0
