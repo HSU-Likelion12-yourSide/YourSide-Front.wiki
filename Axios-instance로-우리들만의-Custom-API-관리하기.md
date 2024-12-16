@@ -36,7 +36,7 @@ Compile (JSX → JavaScript)                                                    
                     |                                                                             |
                   async                                                   EventLoop(Promise) ─────┤
                     |                                                           |      ║          |
-                    └─> NetWork ─> Web APIs(Promise Axios Req)                  |      ║          |
+                    └─> NetWork ─> Web APIs(Asncy Result → Promise/Axios&Req)   |      ║          |
                                      |                                          |      ║          |
                          << Promise state (Pending) >>                          |      ║          |
                                      |                                          |      ║          |
