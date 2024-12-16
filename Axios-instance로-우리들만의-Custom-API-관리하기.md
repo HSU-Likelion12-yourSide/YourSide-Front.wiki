@@ -22,15 +22,15 @@ Compile (JSX → JavaScript)                                                    
        Mount(RunTime on)                                                                 UnMount(RunTime off)
               |                                                                                   |
               |                                                                                   |
-              └─> CallStack ──────────────── (prev CallStack Task End) ─────────────── Promise Running (Axios 호출 시작)
-                    |                                                                             |
-                    |                                                                    Promise Result(resolve or reject)
-   ╔═════════< CallStack >══════════╗                                                             |
-   ║       useEffect Run            ║                                                             |
-   ║      fetchData() Call          ║                                                             |
-   ║  fetchAPI(REACT_APP_API_URL)   ║                                                             |
-   ║    GET/POST/PUT/DELETE Req     ║                                                             |
-   ╚════════════════════════════════╝                                                             |
+              └─> CallStack ──────────────── (prev CallStack Task End) ──────────── Promise Running (Axios 호출 시작)
+                    |                                                                             ↑
+                    |                                                            << Promise Result(resolve or reject) >>
+                    |                                                                             ↓
+   ╔═════════< CallStack >═════════════╗                                                          |
+   ║           useEffect Run           ║                                                          |
+   ║ fetchData(REACT_APP_API_URL) Call ║                                                          |
+   ║       GET/POST/PUT/DELETE Req     ║                                                          |
+   ╚═══════════════════════════════════╝                                                          |
                     |                                                                             |
          << Browser is Loading >>                                                                 |
                     |                                                                             |
