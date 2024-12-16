@@ -26,34 +26,34 @@ Compile (JSX → JavaScript)                                                    
        Mount(RunTime on)                                                                 UnMount(RunTime off)
               |                                                                                   |
               |                                                                                   |
-              └─> CallStack ──────────────── (prev CallStack Task End) ────────── Promise Running (Axios 호출 시작)
-                    |                                                                             ↑
-                    |                                                       << Promise Result(resolve or reject) >>
-                    |                                                                             ↓
+              └─> CallStack ─────────── (prev CallStack Task End) ──────── Promise Call back Runing (Axios 호출 시작)
+                    ║                                                                             ↑
+                    ║                                                       << Promise Result(resolve or reject) >>
+                    ║                                                                             ↓
    ╔═════════< CallStack >═════════════╗                                                          |
    ║           useEffect Run           ║                                                          |
    ║ fetchData(REACT_APP_API_URL) Call ║                                                          |
    ║       GET/POST/PUT/DELETE Req     ║                                                          |
    ╚═══════════════════════════════════╝                                                          |
-                    |                                                                             |
+                    ║                                                                             |
          << Browser is Loading >>                                                                 |
                     |                                                                             |
                   async                                                   EventLoop(Promise) ─────┤
-                    |                                                           |      ║          |
-                    |                                               Promise/Axios&Res  ║          |
-                    |                                                           |      ║          |
-                    └─> NetWork ─> Web APIs(Asncy Result → Promise/Axios&Req)   |      ║          |
-                                     |                                          |      ║          |
-                         << Promise state (Pending) >>                          |      ║          |
-                                     |                                          |      ║          |
-                                     |                                          |      ║          |
-                                     ├────────────> Call(back)Queue ────────────┘      ║          |
-                                     ║                                                 ║          |
+                    |                                                       |          ║          |
+                    |                                                       |          ║          |
+                    └─> NetWork ─> Web APIs(Asncy Result → type/Promise)    |          ║          |
+                                     |                                      |          ║          |
+                                     |                                      ↑          ║          |
+                             << *Promise&Req >>                  << *Promsie/&Res >>   ║          |
+                                     |                                      ↓          ║          |
+                                     ├──────────> Call(back)Queue ──────────┤          ║          |
+                                     ║                                      |          ║          |
+                                     ║                           *if recject is Error  ║          |
                                      ║                                                 ║          |
                                      ╚══════<< Browser is Still Loading >>═════════════╝          |
                                                                                                   |
                                                                                                   |
-                                                                                      Browser/React Update
-                                  (setState → Re-Rendering : <Changed isState value or Props value approve to UI>)
+                                                                                  Browser/React Update
+                         (setState → Re-Rendering : <Changed isState value or Props value approve to UI>)
 
 ```
