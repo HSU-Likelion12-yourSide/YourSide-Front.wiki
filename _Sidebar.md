@@ -1,5 +1,5 @@
 # Your-Side v1.0.0
-<details>
+<details open>
 <summary>목차</summary>
 
 - [🏡 Home](https://github.com/HSU-Likelion12-yourSide/YourSide-Front/wiki "Home")
