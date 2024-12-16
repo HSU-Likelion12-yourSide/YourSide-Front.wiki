@@ -26,9 +26,9 @@ Compile (JSX → JavaScript)                                                    
        Mount(RunTime on)                                                                 UnMount(RunTime off)
               |                                                                                   |
               |                                                                                   |
-              └─> CallStack ─────────── (prev CallStack Task End) ─────── Promise Call back Runing (Axios 호출 시작)
+              └─> CallStack ─────────── (prev CallStack Task End) ────── Promise Call back Runing (Axios 호출 시작)
                     ║                                                                             ↑
-                    ║                                                      << Promise Result(resolve or reject) >>
+                    ║                                                     << Promise Result(resolve or reject) >>
                     ║                                                                             ↓
    ╔═════════< CallStack >═════════════╗                                                          |
    ║           useEffect Run           ║                                                          |
