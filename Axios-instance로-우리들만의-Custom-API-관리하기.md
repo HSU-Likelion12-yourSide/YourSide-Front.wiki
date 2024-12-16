@@ -24,29 +24,30 @@ Compile (JSX → JavaScript)                                                    
               |                                                                                   |
               └─> CallStack ──────────────── (prev CallStack Task End) ─────────────── Promise Running (Axios 호출 시작)
                     |                                                                             |
+                    |                                                                    Promise Result(resolve or reject)
    ╔═════════< CallStack >══════════╗                                                             |
-   ║       useEffect 실행           ║                                                             |
-   ║      fetchData() 호출          ║                                                             |
+   ║       useEffect Run            ║                                                             |
+   ║      fetchData() Call          ║                                                             |
    ║  fetchAPI(REACT_APP_API_URL)   ║                                                             |
-   ║    GET/POST/PUT/DELETE 요청    ║                                                             |
+   ║    GET/POST/PUT/DELETE Req     ║                                                             |
    ╚════════════════════════════════╝                                                             |
                     |                                                                             |
          << Browser is Loading >>                                                                 |
                     |                                                                             |
-                  async                                                   EventLoop(Promise) ─────┘
-                    |                                                           |      ║
-                    └─> NetWork ─> Web APIs(Promise) <── Axios 요청 실행        |      ║
-                                     |                                          |      ║
-             << Promise 상태 (Pending → Resolved/Rejected) >>                   |      ║
-                                     |                                          |      ║
-                                     |                                          |      ║
-                                     ├────────────> Call(back)Queue ────────────┘      ║
-                                     ║                                                 ║
-                                     ║                                                 ║
-                                     ╚══════<< Browser is Still Loading >>═════════════╝
-                                                                                |
-                                                                                |
-                                                                     Browser/React Update
-                                          (setState → Re-Rendering : <Changed isState value or Props value approve to UI>)
+                  async                                                   EventLoop(Promise) ─────┤
+                    |                                                           |      ║          |
+                    └─> NetWork ─> Web APIs(Promise Axios Req)                  |      ║          |
+                                     |                                          |      ║          |
+                         << Promise state (Pending) >>                          |      ║          |
+                                     |                                          |      ║          |
+                                     |                                          |      ║          |
+                                     ├────────────> Call(back)Queue ────────────┘      ║          |
+                                     ║                                                 ║          |
+                                     ║                                                 ║          |
+                                     ╚══════<< Browser is Still Loading >>═════════════╝          |
+                                                                                                  |
+                                                                                                  |
+                                                                                        Browser/React Update
+                                                         (setState → Re-Rendering : <Changed isState value or Props value approve to UI>)
 
 ```
