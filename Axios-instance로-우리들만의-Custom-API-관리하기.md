@@ -15,6 +15,10 @@ React에서 **커스텀 훅(Custom Hook)**은 기존 훅(useState, useEffect 등
   Axios 호출은 컴포넌트가 마운트된 이후 실행된다. 이는 런타임에 발생하며 CallStack에서 Promise 작업이 생성된다. 이후 Web API와 NetWork 단계를 거쳐서 서버와 통신하고 Promise로 결과를 반환 받는다. 이 결과는 CallBack Queue에 전달되어 EventLoop를 통해 CallStack으로 다시 돌아온다. 아래 다이어그램을 통해 전반적인 동작을 이해할 수 있다.
 
 ```
+> Promise&Req = await is pendding(request)
+> Promise&Res = await is resolved(response)
+
+
         Component.jsx
               |
 Compile (JSX → JavaScript)                                                                       END
@@ -35,6 +39,8 @@ Compile (JSX → JavaScript)                                                    
          << Browser is Loading >>                                                                 |
                     |                                                                             |
                   async                                                   EventLoop(Promise) ─────┤
+                    |                                                           |      ║          |
+                    |                                               Promise/Axios&Res  ║          |
                     |                                                           |      ║          |
                     └─> NetWork ─> Web APIs(Asncy Result → Promise/Axios&Req)   |      ║          |
                                      |                                          |      ║          |
