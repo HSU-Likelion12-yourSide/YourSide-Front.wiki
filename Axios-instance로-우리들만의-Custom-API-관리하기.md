@@ -24,7 +24,7 @@ Compile (JSX → JavaScript)                                                    
               |                                                                                   |
               └─> CallStack ──────────────── (prev CallStack Task End) ──────────── Promise Running (Axios 호출 시작)
                     |                                                                             ↑
-                    |                                                            << Promise Result(resolve or reject) >>
+                    |                                                        << Promise Result(resolve or reject) >>
                     |                                                                             ↓
    ╔═════════< CallStack >═════════════╗                                                          |
    ║           useEffect Run           ║                                                          |
@@ -47,7 +47,7 @@ Compile (JSX → JavaScript)                                                    
                                      ╚══════<< Browser is Still Loading >>═════════════╝          |
                                                                                                   |
                                                                                                   |
-                                                                                        Browser/React Update
-                                                         (setState → Re-Rendering : <Changed isState value or Props value approve to UI>)
+                                                                                      Browser/React Update
+                                   (setState → Re-Rendering : <Changed isState value or Props value approve to UI>)
 
 ```
